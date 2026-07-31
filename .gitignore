@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+.env
+raw_data/traffic_data.csv
+.env.example
