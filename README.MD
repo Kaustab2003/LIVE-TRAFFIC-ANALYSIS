@@ -243,6 +243,8 @@ FROM warehouse.vw_traffic_hourly_metrics
 ORDER BY calendar_date DESC, hour;
 ```
 
+For instructions on connecting VS Code to PostgreSQL and executing SQL files, see [sql/README.md](sql/README.md).
+
 ## Power BI dashboard
 
 1. In Power BI Desktop, select **Get data** → **PostgreSQL database**.
