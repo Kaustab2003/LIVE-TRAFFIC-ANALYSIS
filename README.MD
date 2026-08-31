@@ -247,6 +247,10 @@ For instructions on connecting VS Code to PostgreSQL and executing SQL files, se
 
 ## Power BI dashboard
 
+![Google Map Live Traffic & Ride Analytics Dashboard](docs/traffic_analytics_dashboard.png)
+
+### Setup instructions
+
 1. In Power BI Desktop, select **Get data** → **PostgreSQL database**.
 2. Enter server `localhost:5432` and database `traffic_analytics`.
 3. Use **Import** mode and load `warehouse.vw_trip_analytics` first.
